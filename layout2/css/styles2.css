@@ -1,0 +1,25 @@
+.container{
+  display:grid;
+  grid-template-rows:auto 1fr auto;
+  height:100vh;
+  gap:10px;
+}
+
+.header{
+  background:#ccc;
+  text-align:center;
+  padding:20px;
+}
+
+.content{
+  background:#eee;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.footer{
+  background:#bbb;
+  text-align:center;
+  padding:20px;
+}
